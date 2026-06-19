@@ -1,0 +1,10 @@
+# 抓取的数据与生成的图片不入库
+*.csv
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
